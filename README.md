@@ -27,7 +27,7 @@ IT student with a strong interest in networking, along with hands-on experience 
 
 ## 🚀 Featured Project
 
-**[NorthStar Logistics: Multi-Site Network](https://github.com/AbdulrhmanHesham/YOUR_REPO_NAME)**
+**[NorthStar Logistics: Multi-Site Network](https://github.com/AbdulrhmanHesham/NorthStar)**
 A Packet Tracer project connecting a headquarters and two branches with dual-core redundancy (HSRP, EtherChannel, Rapid PVST+), single-area OSPF, DHCP relay, PAT, SSH, ACLs and switch security. Includes failure tests and a full troubleshooting record.
 
 ## 📊 GitHub Stats
