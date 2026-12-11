@@ -1,18 +1,35 @@
-# 💫 About Me:
-IT student skilled in Java, Python, and networking, with hands-on experience in software development and introductory machine learning projects. Passionate about AI and data-driven solutions, eager to contribute to innovative technology initiatives.
+## 💫 About Me
 
+IT student with a strong interest in networking, along with hands-on experience in Java, Python and introductory machine learning. I design, build and troubleshoot enterprise-style networks, including redundant campus and multi-site designs with OSPF, HSRP, EtherChannel, VLANs, NAT and layered security. Passionate about networking, AI and data-driven solutions, and eager to contribute to innovative technology initiatives.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/abdulrhmanshaboun) 
+## 🌐 Socials
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=AbdulrhmanHesham&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=AbdulrhmanHesham&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=AbdulrhmanHesham&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
 
----
-[![](https://visitcount.itsvg.in/api?id=AbdulrhmanHesham&icon=0&color=0)](https://visitcount.itsvg.in)
+## 🌐 Networking
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+![Cisco](https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![OSPF](https://img.shields.io/badge/OSPF-0A66C2?style=for-the-badge)
+![HSRP](https://img.shields.io/badge/HSRP-1F3A5F?style=for-the-badge)
+![VLANs](https://img.shields.io/badge/VLANs%20%26%20Trunking-2E7D32?style=for-the-badge)
+![EtherChannel](https://img.shields.io/badge/EtherChannel-6A1B9A?style=for-the-badge)
+![NAT](https://img.shields.io/badge/NAT%20%2F%20PAT-EF6C00?style=for-the-badge)
+![ACLs](https://img.shields.io/badge/ACLs%20%26%20SSH-C62828?style=for-the-badge)
+
+## 💻 Tech Stack
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+
+## 🚀 Featured Project
+
+**[NorthStar Logistics: Multi-Site Network](https://github.com/AbdulrhmanHesham/YOUR_REPO_NAME)**
+A Packet Tracer project connecting a headquarters and two branches with dual-core redundancy (HSRP, EtherChannel, Rapid PVST+), single-area OSPF, DHCP relay, PAT, SSH, ACLs and switch security. Includes failure tests and a full troubleshooting record.
+
+## 📊 GitHub Stats
+
+![Stats](https://github-readme-stats.vercel.app/api?username=AbdulrhmanHesham&show_icons=true&theme=tokyonight)
