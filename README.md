@@ -4,7 +4,7 @@ IT student with a strong interest in networking, along with hands-on experience 
 
 ## 🌐 Socials
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/abdulrhmanshaboun)
 
 ## 🌐 Networking
 
@@ -27,7 +27,7 @@ IT student with a strong interest in networking, along with hands-on experience 
 
 ## 🚀 Featured Project
 
-**[NorthStar Logistics: Multi-Site Network](https://github.com/AbdulrhmanHesham/NorthStar)**
+**[NorthStar Logistics: Multi-Site Network](https://github.com/AbdulrhmanHesham/NorthStar-Network-Project)**
 A Packet Tracer project connecting a headquarters and two branches with dual-core redundancy (HSRP, EtherChannel, Rapid PVST+), single-area OSPF, DHCP relay, PAT, SSH, ACLs and switch security. Includes failure tests and a full troubleshooting record.
 
 ## 📊 GitHub Stats
